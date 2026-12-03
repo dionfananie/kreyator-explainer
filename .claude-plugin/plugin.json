@@ -1,8 +1,21 @@
 {
   "name": "kreyator-explainer",
-  "version": "1.3.0",
-  "description": "Short explainer video skills for Reels, TikTok and YouTube Shorts: biografi-explainer (editorial motion graphic biographies, fast Group C render), vox-explainer (Vox-style newsprint paper collage, 12 fps stop-motion, Group C render) whiteboard-explainer (hand-drawn dry-erase marker style) and motion-explainer (flat motion graphics drawn in code, length follows the voice-over). Rendered to MP4.",
-  "author": { "name": "Dion" },
+  "version": "2.0.0",
+  "description": "Short explainer video skills for Reels, TikTok and YouTube Shorts: kreyator-biografi (editorial motion graphic biographies), kreyator-vox-explainer (newsprint paper collage), kreyator-whiteboard (dry-erase marker style, SKILL.md only) and motion-explainer (flat motion graphics drawn in code).",
+  "author": {
+    "name": "Dion"
+  },
   "license": "MIT",
-  "keywords": ["explainer", "biografi", "biography", "vox", "paper-collage", "whiteboard", "motion-graphics", "short-form", "video", "claude-skill"]
+  "keywords": [
+    "explainer",
+    "biografi",
+    "biography",
+    "vox",
+    "paper-collage",
+    "whiteboard",
+    "motion-graphics",
+    "short-form",
+    "video",
+    "claude-skill"
+  ]
 }

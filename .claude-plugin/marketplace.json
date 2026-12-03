@@ -1,7 +1,13 @@
 {
   "name": "kreyator-explainer",
-  "owner": { "name": "Dion" },
+  "owner": {
+    "name": "Dion"
+  },
   "plugins": [
-    { "name": "kreyator-explainer", "source": "./", "description": "Short explainer video skills: biografi-explainer, vox-explainer, whiteboard-explainer and motion-explainer, rendered to MP4." }
+    {
+      "name": "kreyator-explainer",
+      "source": "./",
+      "description": "Short explainer video skills: kreyator-biografi, kreyator-vox-explainer, kreyator-whiteboard and motion-explainer."
+    }
   ]
 }
